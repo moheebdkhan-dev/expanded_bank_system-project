@@ -1,0 +1,49 @@
+﻿  bank_system.cpp
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsString.h(39,27): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsString.h(59,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsString.h(99,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsString.h(203,22): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsString.h(272,13): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsString.h(276,20): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUser.h(149,16): warning C4091: 'static ': ignored on left of 'clsUser::stLoginDataRecord' when no variable is declared
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsBankClient.h(157,10): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsBankClient.h(264,19): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsAddNewClientScreen.h(39,63): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsAddNewClientScreen.h(39,63): warning C4244:         with
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsAddNewClientScreen.h(39,63): warning C4244:         [
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsAddNewClientScreen.h(39,63): warning C4244:             T=double
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsAddNewClientScreen.h(39,63): warning C4244:         ]
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUpdateClientScreen.h(24,63): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUpdateClientScreen.h(24,63): warning C4244:         with
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUpdateClientScreen.h(24,63): warning C4244:         [
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUpdateClientScreen.h(24,63): warning C4244:             T=double
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUpdateClientScreen.h(24,63): warning C4244:         ]
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsTotalBalancesScreen.h(55,54): warning C4244: 'argument': conversion from 'double' to '__int64', possible loss of data
+  (compiling source file 'bank_system.cpp')
+  
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsBankClient.h(240,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsUser.h(319,1): warning C4715: 'clsUser::Save': not all control paths return a value
+C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\bank_system\clsBankClient.h(267,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+  bank_system.vcxproj -> C:\moheeb\zero_to_hero_series\course11\bank_system\expanded_bank_system-project\x64\Debug\bank_system.exe

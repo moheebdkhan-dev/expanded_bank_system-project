@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\clsMainMenuScreen.obj",
+            "outputs": [
+                "x64\\Debug\\clsMainMenuScreen.h.obj.dt.module.json",
+                "x64\\Debug\\clsMainMenuScreen.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
